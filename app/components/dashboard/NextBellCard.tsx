@@ -1,7 +1,7 @@
 "use client";
 
 import { Play, SkipForward } from "lucide-react";
-import { NextBellInfo } from "./types";
+import { NextBellInfo } from "../types";
 
 interface NextBellCardProps {
   data: NextBellInfo;

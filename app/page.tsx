@@ -1,6 +1,6 @@
 import BellScheduleTable from "./components/audio/BellScheduleTable";
 import FooterBar from "./components/FootBar";
-import NextBellCard from "./components/NextBellCard";
+import NextBellCard from "./components/dashboard/NextBellCard";
 import TodayOverview from "./components/TodayOverview";
 
 import { nextBell, scheduleData } from "./components/mockData";

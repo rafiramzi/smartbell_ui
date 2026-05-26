@@ -43,3 +43,12 @@ export const scheduleEntries: BellEntry[] = [
     status: "Inactive",
   },
 ];
+
+// Audio tracks selectable in the bell schedule modal.
+export const audioTrackOptions = [
+  "Standard Chime 1.mp3",
+  "Short Ring.mp3",
+  "Upbeat Tone.mp3",
+  "Warning Chime (Soft)",
+  "Emergency Evac Standard.mp3",
+];

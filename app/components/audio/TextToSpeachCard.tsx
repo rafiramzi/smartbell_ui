@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Volume2, Play, Radio } from "lucide-react";
-import { VoiceOption } from "./audioTypes";
+import { VoiceOption } from "../audioTypes";
 
 interface TextToSpeechCardProps {
   voiceOptions: VoiceOption[];

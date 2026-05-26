@@ -12,15 +12,15 @@ export const timezoneOptions: Timezone[] = [
 
 export const settingsData: SettingsData = {
   general: {
-    schoolName: "Furap halimun",
+    schoolName: "SDIT AL-FATIH",
     timezone: "Eastern Time (ET)",
-    speakerName: "Campus Wide Audio System",
+    speakerName: "School Wide Audio System",
     speakerConnected: true,
   },
   admin: {
     name: "Principal Skinner",
     role: "System Administrator",
-    email: "admin@furap.com",
+    email: "admin@email.com",
     phone: "(555) 123-4567",
     avatarUrl: "",
   },

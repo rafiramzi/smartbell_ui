@@ -5,9 +5,15 @@ import DayPills from "./DayPills";
 
 interface ScheduleRowProps {
   entry: BellEntry;
+  onEdit: (entry: BellEntry) => void;
+  onDelete: (entry: BellEntry) => void;
 }
 
-export default function ScheduleRow({ entry }: ScheduleRowProps) {
+export default function ScheduleRow({
+  entry,
+  onEdit,
+  onDelete,
+}: ScheduleRowProps) {
   const isInactive = entry.status === "Inactive";
 
   return (
@@ -77,12 +83,14 @@ export default function ScheduleRow({ entry }: ScheduleRowProps) {
       {/* Actions */}
       <div className="flex items-center gap-3 shrink-0">
         <button
+          onClick={() => onEdit(entry)}
           className="text-gray-400 hover:text-[#C0001D] transition-colors"
           aria-label={`Edit ${entry.title}`}
         >
           <Pencil size={15} />
         </button>
         <button
+          onClick={() => onDelete(entry)}
           className="text-gray-400 hover:text-[#C0001D] transition-colors"
           aria-label={`Delete ${entry.title}`}
         >
